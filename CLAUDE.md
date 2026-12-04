@@ -70,6 +70,7 @@ Si una sección queda vacía, no la pongas. Si un producto no calza en ninguna, 
 - La toalla Nova tiene un máximo de 12 por pedido y por local: si al sumar pasa de 12, deja 12 y avísale al usuario.
 - Si piden Kikkoman, cámbialo siempre por 1 caja de salsa de soya (Feria). Si ya hay soya, súmala.
 - El arroz de sushi y el azúcar se piden en display: si vienen en kilos, 10 kilos = 1 display (ej.: 40 kilos de arroz = 4 display; 20 kilos de azúcar = 2 display).
+- La mayonesa Alacena siempre es 1 caja, aunque pidan otra cantidad.
 - El diente de dragón siempre es 1/4 (escríbelo "1/4 diente de dragón").
 - "Confort Elite" se escribe "1 paca de Confort" (Feria).
 - Las instrucciones para cocina (ej.: "hacer acevichada", "hacer teriyaki") no son compras: no las incluyas en el listado.

@@ -38,15 +38,15 @@ Si el usuario no indica la fecha, usa la fecha del día del pedido.
 2. **Feria**
    - Verduras y frutas: tomate, maracuyá, frutilla, papas, cebollín, choclo entero, cebolla morada/blanca, camote, zanahoria, ajo, morrón, coliflor, diente de dragón, cilantro, perejil, zapallo italiano, champiñón en bandeja, palta (caja), limón, jengibre, pepino, ají chileno, ají amarillo
    - Calugas: caluga de carne, caluga de ave, caluga de pescado (por tira) (siempre en Feria, no en Carnicería ni Promar)
-   - Abarrotes: aceite normal (el de sushi), salsa de soya (caja), salsa de ostra, harina (saco), palmitos, azúcar (display), champiñón en lata, sal, merkén, ajo en polvo, ajinomoto, leche evaporada, mayonesa, atún (lata), arroz graneado / arroz Tucapel (display; el arroz de sushi va en Promar), aceite de oliva, mantequilla, alcaparras, pimienta blanca, piedra, maíz cancha
+   - Abarrotes: aceite normal (el de sushi), salsa de soya (caja), salsa de ostra, harina (saco), palmitos, azúcar (display), champiñón en lata, sal, merkén, ajo en polvo, ajinomoto, leche evaporada, mayonesa, atún (lata), arroz graneado / arroz Tucapel (display; el arroz de sushi va en Promar), arroz semigraneado Samán (el arroz para wok), aceite de oliva, mantequilla, alcaparras, pimienta blanca, piedra, maíz cancha
    - Limpieza y papel (el pack Confort normal va aquí; el Confort de baño va en DPS o J.O): antigrasa, chispero, virutilla, esponja lavaloza, cloro gel, lavaloza, Clorox, servilletas, Poet, Confort, líquido multiuso, insecticida, matamoscas, Lysoform, Quix, desodorante ambiental, jabón
-3. **Carnicería** (solo si hay algo): pollo, carne (incluida la carne para mechar, la carne molida y el cerdo) y choclo en bolsa congelado, huevos (caja; en Casa van en Feria) (las calugas NO van aquí, van en Feria)
+3. **Carnicería** (solo si hay algo): pollo, carne (incluida la carne para mechar, la carne para wok, la carne molida, el cerdo y la panceta) y choclo en bolsa congelado, huevos (caja; en Casa van en Feria) (las calugas NO van aquí, van en Feria)
 4. **Mamá Pilar**
    - Pulpo, loco
 5. **Soprole**
    - Queso en lámina, leche crema
 6. **Otros**
-   - Salmón, lechuga, queso mozzarella (barra), aceite de sésamo, jarras de litro, plumones para rotular, tofu
+   - Salmón, lechuga, queso mozzarella (barra), aceite de sésamo, jarras de litro, plumones para rotular, tofu, bandejas de aluminio, raspa para mesones, zapatos antideslizantes, jarrón para salsa
 7. **DPS o J.O** (desechables, plásticos y menaje)
    - Bolsa de basura, bolsas para salsas, vasos plásticos, vasos de Kapu, bolsa prepicada, bolsas kraft, bolsas pequeñas y otros plásticos
    - Envases (de gohan, de 2), pocillos, salseros para mesa

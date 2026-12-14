@@ -68,6 +68,7 @@ Si una sección queda vacía, no la pongas. Si un producto no calza en ninguna, 
 - "1 cada 1" o "1 de cada uno" en morrón: escríbelo como "1 morrón amarillo, 1 rojo y 1 verde".
 - Si un producto viene sin cantidad, ponle 1.
 - La toalla Nova tiene un máximo de 12 por pedido y por local: si al sumar pasa de 12, deja 12 y avísale al usuario.
+- La lavaloza tiene un máximo de 2 por pedido y por local: si al sumar pasa de 2, deja 2 y avísale al usuario.
 - Si piden Kikkoman, cámbialo siempre por 1 caja de salsa de soya (Feria). Si ya hay soya, súmala.
 - El arroz de sushi y el azúcar se piden en display: si vienen en kilos, 10 kilos = 1 display (ej.: 40 kilos de arroz = 4 display; 20 kilos de azúcar = 2 display).
 - El queso cheddar siempre se escribe "queso cheddar de 1 litro" (ej.: "2 queso cheddar de 1 litro").

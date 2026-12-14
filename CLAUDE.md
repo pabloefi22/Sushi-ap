@@ -71,6 +71,7 @@ Si una sección queda vacía, no la pongas. Si un producto no calza en ninguna, 
 - La lavaloza tiene un máximo de 2 por pedido y por local: si al sumar pasa de 2, deja 2 y avísale al usuario.
 - Si piden Kikkoman, cámbialo siempre por 1 caja de salsa de soya (Feria). Si ya hay soya, súmala.
 - El arroz de sushi y el azúcar se piden en display: si vienen en kilos, 10 kilos = 1 display (ej.: 40 kilos de arroz = 4 display; 20 kilos de azúcar = 2 display).
+- La caluga de ave (o de pollo) siempre se escribe "caluga de ave de 1 kilo" (ej.: "4 caluga de ave de 1 kilo").
 - El queso cheddar siempre se escribe "queso cheddar de 1 litro" (ej.: "2 queso cheddar de 1 litro").
 - La mayonesa Alacena siempre es 1 caja, aunque pidan otra cantidad.
 - El diente de dragón siempre es 1/4 (escríbelo "1/4 diente de dragón").

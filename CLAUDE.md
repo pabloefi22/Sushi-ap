@@ -46,7 +46,7 @@ Si el usuario no indica la fecha, usa la fecha del día del pedido.
 5. **Soprole**
    - Queso en lámina, leche crema / crema de leche en caja (la de lata va en Feria)
 6. **Otros**
-   - Salmón, lechuga, queso mozzarella (barra), jarras de litro, plumones para rotular, tofu, bandejas de aluminio, raspa para mesones, zapatos antideslizantes, jarrón para salsa
+   - Salmón, lechuga, queso mozzarella (barra), jarras de litro, plumones para rotular, tofu, bandejas de aluminio, raspa para mesones, zapatos antideslizantes, jarrón para salsa, mamaderas para salsas (mayonesa, ketchup, mostaza)
 7. **DPS o J.O** (desechables, plásticos y menaje)
    - Bolsa de basura, bolsas para salsas, vasos plásticos, vasos de Kapu, bolsa prepicada, bolsas kraft, bolsas pequeñas y otros plásticos
    - Envases (de gohan, de 2), pocillos, salseros para mesa

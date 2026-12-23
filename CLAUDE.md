@@ -33,7 +33,7 @@ Si el usuario no indica la fecha, usa la fecha del día del pedido.
    - Pescados y mariscos de proveedor: pescado blanco, camarón (el salmón va en Otros)
    - Gyozas
    - Aluminio, film, aluminio handroll
-   - Arroz (display), nori, papel de arroz, sésamo mix, vinagre de manzana, panko, kanikama, queso cheddar, queso crema, esterillas, Hondashi, jengibre rojo encurtido (caja), sriracha, togarashi, aceite de sésamo, palillos de sushi
+   - Arroz (display), nori, papel de arroz, sésamo mix, vinagre de manzana, panko, kanikama, queso cheddar, queso crema, esterillas, Hondashi, jengibre rojo encurtido (caja), sriracha, togarashi, aceite de sésamo
    - Aceite industrial para freír / aceite de alta temperatura (bidón, el de las papas)
 2. **Feria**
    - Verduras y frutas: tomate, maracuyá, frutilla, papas, cebollín, choclo entero, cebolla morada/blanca, camote, zanahoria, ajo, morrón, coliflor, diente de dragón, cilantro, perejil, zapallo italiano, champiñón en bandeja, palta (caja), limón, jengibre, pepino, ají chileno, ají amarillo
@@ -50,7 +50,7 @@ Si el usuario no indica la fecha, usa la fecha del día del pedido.
 7. **DPS o J.O** (desechables, plásticos y menaje)
    - Bolsa de basura, bolsas para salsas, vasos plásticos, vasos de Kapu, bolsa prepicada, bolsas kraft, bolsas pequeñas y otros plásticos
    - Envases (de gohan, de 2), pocillos, salseros para mesa
-   - Guantes (S / M / L) (los palillos de sushi van en Promar)
+   - Palillos de sushi, guantes (S / M / L)
    - Toalla Nova, rollos para impresora, Confort de baño, paños de cocina, paños para trapear, paños para mesón, traperos de piso, escoba
    - Aluminio y film siguen en Promar
 
